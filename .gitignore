@@ -1,3 +1,16 @@
+local.properties
+*.db
+*.iml
+app/build/
+*.jks
+*.keystore
+build/
+.gradle/
+.idea/
+__pycache__/
+venv/
+.env
+
 # Compiled class file
 *.class
 

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PawsMap</string>
+    <string name="report_a_stray_here">Report a stray here</string>
+    <string name="new_report_title">New Report</string>
+    <string name="new_report_subtitle">Report a stray cat or adoption request</string>
+    <string name="hint_your_name">Your name</string>
+    <string name="hint_category">Category</string>
+    <string name="default_category">Needs Help</string>
+    <string name="hint_animal_details">Animal, colour, condition, number</string>
+    <string name="hint_contact">Contact (required for adoption)</string>
+    <string name="pinned_location_waiting">Pinned Location: Waiting for GPS...</string>
+    <string name="pinned_location_fmt">Pinned Location: %.5f, %.5f</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_send_report">Send Report</string>
+    <string name="marker_snippet_fmt">%1$s\n%2$s</string>
+</resources>
