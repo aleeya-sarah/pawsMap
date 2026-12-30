@@ -1,0 +1,21 @@
+<resources>
+  <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <item name="colorPrimary">#C96A7B</item>
+    <item name="colorPrimaryVariant">#9E4758</item>
+    <item name="colorOnPrimary">#FFFFFF</item>
+    <item name="colorSecondary">#9E4758</item>
+    <item name="colorOnSecondary">#FFFFFF</item>
+    <item name="android:windowBackground">#FDF9F7</item>
+    <item name="colorSurface">#F5ECEE</item>
+    <item name="colorOnSurface">#231F20</item>
+    <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PawsMap.BottomSheet</item>
+  </style>
+
+  <style name="ThemeOverlay.PawsMap.BottomSheet" parent="ThemeOverlay.MaterialComponents.BottomSheetDialog">
+    <item name="bottomSheetStyle">@style/Widget.PawsMap.BottomSheet</item>
+  </style>
+
+  <style name="Widget.PawsMap.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+    <item name="backgroundTint">#FDF9F7</item>
+  </style>
+</resources>
